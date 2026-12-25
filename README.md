@@ -7,5 +7,8 @@
    ‎ <p align ="center">‎‎ ‎ ![](https://komarev.com/ghpvc/?username=smfroilmao&color=F3C2E8&style=plastic&label=Cookies&abbreviated=true)
 
 
- <img width="266" height="239" alt="cb22a8e4de50ddffa2ab140957e8c924" src="https://github.com/user-attachments/assets/92ab02cc-c706-4e41-a080-2c2c56b23f77" />
+ <img width="260" height="260" alt="b8mj4v" src="https://github.com/user-attachments/assets/114c73ba-5317-45cb-9f7e-69deb49d4f54" />
+ 
+
+ omg genuinely what am I doing on roblox
 
