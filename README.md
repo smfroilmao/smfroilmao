@@ -2,5 +2,7 @@
 
 <p align ="center">︵︵︵ ๑ ♡ ๑ ︵︵︵
 
- ‎ <p align ="center">‎‎ ‎ ![](https://komarev.com/ghpvc/?username=smfroilmao&color=F3C2E8&style=plastic&label=Cookies&abbreviated=true)
+   <p align ="center"> <div align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FBD4E7&width=435&lines=%22im+satisfied+with+being+alive.%22;%22goals+are+like+a+coconut+pie.%22;%22that+im+allergic+to.%22";%22 alt="Typing SVG" /></a
+
+   ‎ <p align ="center">‎‎ ‎ ![](https://komarev.com/ghpvc/?username=smfroilmao&color=F3C2E8&style=plastic&label=Cookies&abbreviated=true)
  
